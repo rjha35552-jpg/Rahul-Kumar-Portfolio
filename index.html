@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rahul Kumar Jha | Aspiring Web Developer</title>
+  <meta name="description" content="Portfolio of Rahul Kumar Jha, an IT student in Kathmandu, Nepal, building websites with HTML, CSS, JavaScript, Python and MySQL.">
+  <meta property="og:title" content="Rahul Kumar Jha | Aspiring Web Developer">
+  <meta property="og:description" content="I build digital experiences with creativity and code.">
+  <meta property="og:image" content="images/rahul.webp">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23171717'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>R</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#home" aria-label="Rahul Kumar Jha, home">rahul<span>.</span>jha</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home" data-side="none">
+      <div class="half half-left" aria-hidden="true">
+        <svg class="doodle" viewBox="0 0 300 300" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+          <path d="M30 220c40-90 90-110 130-60s70 40 110-60"/><circle cx="60" cy="70" r="26"/><path d="M210 40l18 36 40 6-29 28 7 40-36-19-36 19 7-40-29-28 40-6z"/>
+        </svg>
+        <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+      </div>
+      <div class="half half-right" aria-hidden="true">
+        <pre class="code"><code>const rahul = {
+  role: "web developer",
+  stack: ["HTML", "CSS", "JS"],
+  learning: true,
+  build() {
+    return idea + code;
+  }
+};</code></pre>
+        <span class="bracket">&lt;/&gt;</span>
+      </div>
+
+      <div class="hero-copy">
+        <div class="side-text left">
+          <button class="tag tag-left" data-side="left" aria-describedby="d-left">Creative Thinker</button>
+          <p id="d-left">UI thinker. Design enthusiast. I start with how something should feel.</p>
+        </div>
+        <div class="side-text right">
+          <button class="tag tag-right" data-side="right" aria-describedby="d-right">Frontend Developer</button>
+          <p id="d-right">Programmer. Tech enthusiast. I turn that idea into working code.</p>
+        </div>
+      </div>
+
+      <img class="hero-portrait" src="images/rahul.webp" width="900" height="1236" alt="Portrait of Rahul looking up and to the side" fetchpriority="high">
+
+      <div class="hero-title">
+        <h1><span class="line"><span>Hi, I'm Rahul.</span></span></h1>
+        <p>I build digital experiences with creativity and code.</p>
+        <a class="btn" href="#projects">Explore My Work</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="wrap">
+        <div class="about-top reveal">
+          <div>
+            <h2>A Little About Me</h2>
+            <p class="lead">I'm Rahul Kumar Jha, an IT student passionate about web development, programming and technology. I enjoy learning new technologies, solving problems and transforming ideas into practical digital solutions. I'm continuously improving my development skills through learning and hands-on projects.</p>
+            <p class="lead">I'm also a traveller. I love exploring new places, old streets and different cultures, and I bring that curiosity into the things I build.</p>
+          </div>
+          <dl class="facts">
+            <div><dt>Background</dt><dd>Studying for a Bachelor's degree in IT in Kathmandu, Nepal.</dd></div>
+            <div><dt>Learning journey</dt><dd>Started with HTML and CSS, then moved on to C, C++, Python, MySQL and JavaScript through small projects.</dd></div>
+            <div><dt>Interests</dt><dd>Travelling, clean interfaces, databases, and figuring out why something doesn't work.</dd></div>
+            <div><dt>Career goal</dt><dd>Become a professional frontend developer and build practical software.</dd></div>
+          </dl>
+        </div>
+        <div class="bento reveal">
+          <figure class="b-a"><img src="images/night-back.jpg" width="620" height="824" loading="lazy" alt="Rahul looking at a double-decker bus on a city street at night"></figure>
+          <figure class="b-center"><img src="images/window.jpg" width="820" height="1093" loading="lazy" alt="Rahul looking out of a carved wooden window in sunlight"><figcaption>Traveller at heart</figcaption></figure>
+          <figure class="b-c"><img src="images/hoodie.jpg" width="620" height="827" loading="lazy" alt="Rahul in a black hoodie on a night street"></figure>
+          <figure class="b-b"><img src="images/food.jpg" width="720" height="460" loading="lazy" alt="A pizza and three burgers on a table"></figure>
+          <figure class="b-d"><img src="images/bw-cafe.jpg" width="620" height="827" loading="lazy" alt="Black and white photo of Rahul using his phone at a cafe table"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="wrap">
+        <h2 class="reveal">What I Bring to the Table</h2>
+        <div class="skill-grid">
+          <article class="skill reveal"><h3>Frontend</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></article>
+          <article class="skill reveal"><h3>Programming</h3><ul><li>C</li><li>C++</li><li>Python</li></ul></article>
+          <article class="skill reveal"><h3>Database</h3><ul><li>MySQL</li><li>Database management</li></ul></article>
+          <article class="skill reveal"><h3>Other</h3><ul><li>Responsive design</li><li>Problem solving</li><li>Basic UI/UX</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <h2 class="reveal">Some Things I've Built</h2>
+        <div class="project-grid">
+          <article class="project reveal">
+            <div class="thumb t1" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="p-body">
+              <h3>Personal Portfolio Website</h3>
+              <p>My personal brand and professional profile, built from scratch.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="p-actions"><a class="btn btn-sm" href="#" data-placeholder>Live Demo</a><a class="btn btn-sm btn-ghost" href="https://github.com/rjha35552-jpg/" target="_blank" rel="noopener">GitHub</a></div>
+            </div>
+          </article>
+          <article class="project reveal">
+            <div class="thumb t3" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="p-body">
+              <h3>Database Management Project</h3>
+              <p>MySQL database design, queries, operations and table relationships.</p>
+              <ul class="tags"><li>MySQL</li><li>SQL</li><li>Python</li></ul>
+              <div class="p-actions"><a class="btn btn-sm" href="#" data-placeholder>Live Demo</a><a class="btn btn-sm btn-ghost" href="https://github.com/rjha35552-jpg/" target="_blank" rel="noopener">GitHub</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section skills" id="education">
+      <div class="wrap narrow">
+        <h2 class="reveal">My Education</h2>
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="dot" aria-hidden="true"></span>
+            <h3>Bachelor's Degree in Information Technology</h3>
+            <p class="meta">Techspire College, Affiliated to Asia Pacific University · Currently studying</p>
+            <p>Learning areas: web development, programming with Python, database management with MySQL, and problem solving.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="wrap two-col contact">
+        <div class="reveal">
+          <h2>Let's Build Something Together</h2>
+          <ul class="links">
+            <li><span>Email</span><a href="mailto:rjha35552@gmail.com">rjha35552@gmail.com</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/rahul-kumar-a8b4b03a4/" target="_blank" rel="noopener">linkedin.com/in/rahul-kumar-a8b4b03a4</a></li>
+            <li><span>GitHub</span><a href="https://github.com/rjha35552-jpg/" target="_blank" rel="noopener">github.com/rjha35552-jpg</a></li>
+          </ul>
+        </div>
+        <form class="form reveal" id="form" novalidate>
+          <label>Name<input name="name" type="text" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          <label>Subject<input name="subject" type="text" required></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn" type="submit">Send Message</button>
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© <span id="year"></span> Rahul Kumar Jha. Kathmandu, Nepal.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
